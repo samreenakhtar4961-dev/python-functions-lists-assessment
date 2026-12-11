@@ -149,8 +149,8 @@ The following are test scenarios and expected results. Run them in Python and re
 ## 8. Author Details
 
 Replace these placeholders before submission:
-- **GitHub Username:** `YOUR_GITHUB_USERNAME`
-- **Email:** `YOUR_EMAIL_ADDRESS`
+- **GitHub Username:** `samreenakhtar4961-dev`
+- **Email:** `samreenakhtar4961@gmail.com`
 
 ## Submission Checklist
 - [ ] Create repository `python-functions-lists-assessment`.
